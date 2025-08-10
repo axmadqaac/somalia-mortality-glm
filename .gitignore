@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_convert/
+profile_default/
+*.nbconvert.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Data & outputs (keep samples only)
+data/*.csv
+data/*.xlsx
+data/*.parquet
+data/*.sav
+data/*.dta
+data/*.zip
+data/*.7z
+data/*.tar
+data/*.tar.gz
+data/*.shp
+data/*.dbf
+data/*.shx
+data/*.geojson
+data/*.tif
+data/*.gpkg
+!data/sample/**
+
+# Models & cache
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.onnx
+.cache/
+
+# Figures-heavy exports
+outputs/*.pdf
+outputs/*.png
+outputs/*.svg
+outputs/*.html
+!outputs/README.md
